@@ -1,0 +1,254 @@
+    @media (max-width: 768px) {
+      .globe-section .pill-row {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding: 16px 20px;
+        scrollbar-width: none
+      }
+      .globe-section .pill-row::-webkit-scrollbar {
+        display: none
+      }
+      .globe-section .pill-row-scroll::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 40px;
+        background: linear-gradient(90deg, rgba(6, 10, 18, 0), var(--globe-section-bg));
+        pointer-events: none
+      }
+      .globe-section .country-pill {
+        flex-shrink: 0
+      }
+      .globe-section .subtle-scale-text,
+      .globe-section .enroll-micro-copy {
+        padding: 0 24px
+      }
+    }
+    @media (max-width: 560px) {
+      .globe-section .globe-viewport {
+        height: 320px
+      }
+      .globe-section .student-card {
+        padding: 24px
+      }
+      .globe-section .student-name-row {
+        align-items: flex-start
+      }
+      .globe-section .student-photo-circle {
+        width: 68px;
+        height: 68px;
+        font-size: 20px
+      }
+      .globe-section .student-name {
+        font-size: 18px
+      }
+      .globe-section .enroll-btn {
+        width: calc(100% - 48px);
+        max-width: 320px;
+        font-size: 17px
+      }
+      .globe-section .live-feed {
+        display: none
+      }
+    }
+    .section-pre {
+      font-family: var(--font-body);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--crimson-glow);
+      margin-bottom: 16px;
+      font-weight: 500
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 52px;
+      line-height: 1.15;
+      margin-bottom: 16px
+    }
+    .section-sub {
+      font-size: 18px;
+      color: var(--text-secondary);
+      font-weight: 400;
+      line-height: 1.6
+    }
+    .section-header {
+      text-align: center;
+      margin-bottom: var(--space-xl)
+    }
+    .pillars-section {
+      padding: 100px 0
+    }
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto
+    }
+    .pillar-card {
+      background: var(--dark-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 48px 40px;
+      transition: all .3s
+    }
+    .pillar-card:hover {
+      border-color: var(--crimson);
+      transform: translateY(-4px)
+    }
+    .pillar-num {
+      font-family: var(--font-mono);
+      font-size: 80px;
+      font-weight: 900;
+      color: var(--crimson);
+      opacity: 0.3;
+      line-height: 1
+    }
+    .pillar-card h3 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 28px;
+      margin-top: 16px;
+      margin-bottom: 12px
+    }
+    .pillar-card p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      line-height: 1.6
+    }
+    .pillar-accent {
+      width: 40px;
+      height: 2px;
+      background: var(--crimson);
+      margin-top: 24px
+    }
+    .pillar-card.pillar-full {
+      grid-column: 1/-1;
+      border-left: 4px solid var(--crimson);
+      background: var(--dark-elevated)
+    }
+    .pillar-card.pillar-full .pillar-num {
+      color: var(--gold)
+    }
+    .pillar-card.pillar-full .pillar-accent {
+      background: var(--gold)
+    }
+    .powder-section {
+      padding: 100px 0;
+      background: linear-gradient(135deg, var(--powder-bg-start) 0%, var(--powder-bg-mid) 55%, var(--bg-primary) 100%);
+      color: var(--powder-heading);
+      position: relative
+    }
+    .powder-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='200' height='200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' /%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none
+    }
+    .powder-layout {
+      display: flex;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+      z-index: 1
+    }
+    .powder-text {
+      flex: 1;
+      min-width: 0;
+      max-width: 760px
+    }
+    .powder-partner {
+      font-size: 13px;
+      color: var(--gold);
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 8px
+    }
+    .powder-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 48px;
+      line-height: 1.15;
+      color: var(--powder-heading);
+      text-wrap: balance;
+      margin-bottom: 24px
+    }
+    .powder-title .zero {
+      color: var(--gold);
+      font-size: 56px
+    }
+    .powder-body {
+      font-size: 17px;
+      color: var(--powder-copy);
+      line-height: 1.7;
+      max-width: 760px;
+      margin-bottom: 32px
+    }
+    .powder-checklist {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 24px;
+      margin-bottom: 36px
+    }
+    .powder-check {
+      font-size: 15px;
+      color: var(--powder-copy);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px
+    }
+    .powder-check span {
+      color: var(--gold)
+    }
+    .powder-cards {
+      flex: 0 0 420px;
+      display: flex;
+      flex-direction: column;
+      align-self: center;
+      gap: 20px
+    }
+    .proof-card {
+      background: var(--powder-card-bg);
+      border: 1px solid var(--powder-card-border);
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.14);
+      backdrop-filter: blur(12px);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      position: relative
+    }
+    .proof-card .name {
+      font-weight: 600;
+      font-size: 17px;
+      margin-bottom: 4px
+    }
+    .proof-card .school {
+      font-size: 15px;
+      color: var(--gold);
+      margin-bottom: 4px
+    }
+    .proof-card .detail {
+      font-size: 13px;
+      color: var(--powder-card-copy);
+      margin-bottom: 12px
+    }
+    .proof-card .value {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--gold-light);
+      margin-bottom: 4px
+    }
+    .proof-card .quote {
+      font-style: italic;
+      font-size: 13px;
+      color: var(--powder-card-quote);
+      padding-left: 12px;
+      border-left: 2px solid var(--gold);
+      line-height: 1.5
+    }

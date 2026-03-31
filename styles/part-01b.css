@@ -1,0 +1,74 @@
+    html {
+      scroll-behavior: smooth
+    }
+    body {
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased
+    }
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+    img {
+      max-width: 100%;
+      display: block
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px
+    }
+    #progressBar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: var(--crimson-glow);
+      z-index: 9999;
+      width: 0%;
+      transition: width 0.1s linear
+    }
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease
+    }
+    [data-animate].is-visible {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    .navbar {
+      position: fixed;
+      top: 3px;
+      left: 0;
+      width: 100%;
+      height: 64px;
+      z-index: 1000;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 32px;
+      transition: all .3s;
+      position: fixed;
+    }
+    .navbar.scrolled .nav-brand {
+      transform: translateX(-50%) scale(0.9)
+    }
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center
+    }
+    #navLeft {
+      flex: 1;
+      display: flex;
+      justify-content: flex-start;
+      padding-right: 90px;
+    }

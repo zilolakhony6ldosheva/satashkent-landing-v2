@@ -1,0 +1,244 @@
+    .teacher-photo {
+      width: 120px;
+      height: 120px;
+      background: var(--dark-surface);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      flex-shrink: 0
+    }
+    .teacher-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+    .featured-quote {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 22px;
+      line-height: 1.4;
+      margin-bottom: 12px
+    }
+    .featured-attr {
+      font-size: 14px;
+      color: var(--text-muted)
+    }
+    .teachers-carousel-container {
+      position: relative;
+      margin: 40px -40px 0;
+      padding: 0 50px;
+    }
+    .teachers-carousel-viewport {
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+    }
+    .teachers-slider-track {
+      display: flex;
+      gap: 24px;
+      transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+      padding: 10px 0;
+    }
+    .teacher-card {
+      flex: 0 0 calc((100% - 48px) / 3);
+      background: var(--dark-surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    @media (max-width: 1024px) {
+      .teacher-card {
+        flex: 0 0 calc((100% - 24px) / 2);
+      }
+    }
+    @media (max-width: 768px) {
+      .teacher-card {
+        flex: 0 0 100%;
+      }
+      .teachers-carousel-container {
+        padding: 0 10px;
+      }
+      .carousel-control {
+        display: none;
+      }
+    }
+    .teacher-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--crimson-glow);
+      box-shadow: 0 10px 30px var(--shadow-black-03);
+    }
+    .teacher-img {
+      height: 220px;
+      background: var(--dark-elevated);
+      overflow: hidden
+    }
+    .teacher-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top
+    }
+    .teacher-info {
+      padding: 24px
+    }
+    .teacher-info h4 {
+      font-size: 18px;
+      margin-bottom: 4px
+    }
+    .teacher-info .nickname {
+      font-size: 14px;
+      color: var(--crimson-glow);
+      margin-bottom: 8px
+    }
+    .teacher-score-badge {
+      display: inline-flex;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 500;
+      background: var(--gold-soft);
+      color: var(--gold);
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 8px
+    }
+    .teacher-bio {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      margin-bottom: 12px
+    }
+    .teacher-quote {
+      font-style: italic;
+      font-size: 13px;
+      color: var(--text-muted);
+      padding-left: 12px;
+      border-left: 2px solid var(--crimson);
+      line-height: 1.4
+    }
+    .carousel-control {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--dark-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      transition: all 0.2s;
+    }
+    .carousel-control:hover {
+      background: var(--crimson);
+      border-color: var(--crimson);
+      color: var(--white);
+      box-shadow: 0 0 15px var(--crimson-shadow);
+    }
+    .carousel-control svg {
+      width: 20px;
+      height: 20px;
+    }
+    .carousel-control.prev {
+      left: 0;
+    }
+    .carousel-control.next {
+      right: 0;
+    }
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 32px;
+    }
+    .carousel-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--border-subtle);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .carousel-dot.active {
+      background: var(--crimson-glow);
+      width: 24px;
+      border-radius: 4px;
+    }
+    .referral-section {
+      background: var(--dark-elevated);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 48px 0
+    }
+    .referral-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap
+    }
+    .referral-inner h3 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-style: italic;
+      font-size: 28px
+    }
+    .referral-inner p {
+      font-size: 16px;
+      color: var(--text-secondary)
+    }
+    .faq-section {
+      padding: 100px 0
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 24px 0
+    }
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      gap: 16px
+    }
+    .faq-question h4 {
+      font-size: 17px;
+      font-weight: 500
+    }
+    .faq-toggle {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      color: var(--text-secondary);
+      transition: all .2s;
+      flex-shrink: 0;
+      background: transparent
+    }
+    .faq-item.open .faq-toggle {
+      transform: rotate(45deg);
+      color: var(--crimson-glow);
+      border-color: var(--crimson)
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .3s ease
+    }
+    .faq-item.open .faq-answer {
+      max-height: 300px
+    }
+    .faq-answer p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      padding: 16px 0
+    }

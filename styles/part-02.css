@@ -1,0 +1,271 @@
+    #navRight {
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+      padding-left: 90px;
+    }
+    .nav-links a {
+      font-size: 14px;
+      color: var(--text-secondary);
+      transition: color .2s
+    }
+    .nav-links a:hover {
+      color: var(--text-primary)
+    }
+    .nav-brand {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: transform .3s
+    }
+    .nav-brand svg path[fill="white"],
+    .nav-brand svg path[fill="#232323"],
+    .nav-brand svg rect[fill="white"] {
+      fill: var(--text-primary) !important
+    }
+    .navbar.scrolled .nav-brand {
+      transform: translateX(-50%) scale(0.9)
+    }
+    .nav-shield {
+      width: 32px;
+      height: 32px;
+      background: var(--crimson);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-weight: 900;
+      font-size: 11px;
+      font-family: var(--font-mono)
+    }
+    .nav-brand-text {
+      display: flex;
+      flex-direction: column
+    }
+    .nav-brand-name {
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: 2px;
+      color: var(--text-primary)
+    }
+    .nav-brand-tag {
+      font-size: 11px;
+      color: var(--text-secondary)
+    }
+    .lang-toggle {
+      display: flex;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-pill);
+      overflow: hidden
+    }
+    .theme-toggle {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      border: none;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background .2s, transform .2s;
+      padding: 0
+    }
+    .theme-toggle:hover {
+      background: var(--theme-toggle-hover-bg);
+      transform: translateY(-1px)
+    }
+    .theme-toggle svg {
+      width: 18px;
+      height: 18px;
+      color: var(--text-primary)
+    }
+    .theme-icon-moon {
+      display: none
+    }
+    [data-theme="dark"] .theme-icon-moon {
+      display: inline-block
+    }
+    [data-theme="dark"] .theme-icon-sun {
+      display: none
+    }
+    [data-theme="light"] .theme-icon-sun {
+      display: inline-block
+    }
+    .lang-btn {
+      padding: 5px 12px;
+      font-size: 12px;
+      font-family: var(--font-body);
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all .2s
+    }
+    .lang-btn.active {
+      color: var(--crimson-glow);
+      background: var(--crimson-soft)
+    }
+    .btn-enroll {
+      background: var(--crimson);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      padding: 10px 24px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all .2s
+    }
+    .btn-enroll:hover {
+      background: var(--crimson-deep);
+      box-shadow: 0 0 20px var(--crimson-shadow)
+    }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      z-index: 1002;
+      background: none;
+      border: none;
+      padding: 8px
+    }
+    .hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--text-primary);
+      transition: all .3s
+    }
+    .hamburger.open span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px)
+    }
+    .hamburger.open span:nth-child(2) {
+      opacity: 0
+    }
+    .hamburger.open span:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px)
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--mobile-menu-bg);
+      z-index: 1001;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px
+    }
+    .mobile-menu.open {
+      display: flex
+    }
+    .mobile-menu a {
+      font-size: 22px;
+      color: var(--text-primary);
+      font-weight: 500
+    }
+    .mobile-enroll {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 56px;
+      background: var(--crimson-glow);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 600;
+      border: none;
+      z-index: 1000;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center
+    }
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      overflow: hidden;
+      padding: 0;
+      margin: 0;
+    }
+    .hero-image-box {
+      position: relative;
+      width: 100%;
+      height: 55vh;
+      overflow: hidden;
+      background-color: var(--near-black);
+    }
+    .hero-visual-bg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+    .hero-image-box::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 120px;
+      background: linear-gradient(to bottom, transparent, var(--bg-primary));
+      pointer-events: none;
+      z-index: 2;
+    }
+    .hero-text-box {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-primary);
+      padding: 40px 20px;
+    }
+    #heroParticles {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+    /* Removed old vignette as requested */
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      width: 100%;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--crimson);
+      color: var(--crimson-glow);
+      font-size: 13px;
+      padding: 6px 16px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 16px
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 88px;
+      line-height: 1.05;
+      color: var(--text-primary);
+      margin: 0
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold)
+    }

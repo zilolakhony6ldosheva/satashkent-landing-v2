@@ -1,0 +1,38 @@
+  <div class="story-modal-overlay" id="storyModalOverlay" onclick="if(event.target===this) closeStoryModal()">
+    <div class="story-modal-card">
+      <button class="story-modal-close" onclick="closeStoryModal()">✕</button>
+      <div class="story-modal-inner">
+        <div class="story-modal-top">
+          <div class="story-modal-photo" id="modalPhoto"></div>
+          <div class="story-modal-header-info">
+            <div class="story-modal-name-row">
+              <span class="story-modal-name" id="modalName"></span>
+              <span class="modal-divider-slash">/</span>
+              <span class="modal-score-tag" id="modalScoreBadge"></span>
+              <span class="modal-dot">·</span>
+              <span class="scholarship-badge-inline" id="modalScholarshipBadge"></span>
+            </div>
+            <div class="story-modal-acc-section">
+              <div class="story-modal-acc-label">ACCEPTED TO:</div>
+              <div class="story-modal-uni-logos">
+                <img id="modalUniLogo" class="story-modal-uni-img" src="" style="display:none" alt="" onerror="this.style.display='none';">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="story-modal-text" id="modalFullStory"></div>
+        <div class="story-modal-bottom" id="modalCountryBottom"></div>
+      </div>
+    </div>
+  </div>
+  <div class="pdf-modal-overlay" id="pdfModal">
+    <div class="pdf-modal-container">
+      <div class="pdf-modal-header">
+        <div class="pdf-modal-title" id="modalTitle">Student Score Preview</div>
+        <button class="pdf-close" onclick="closePDF()">&times;</button>
+      </div>
+      <div class="pdf-content">
+        <iframe id="pdfFrame" src=""></iframe>
+      </div>
+    </div>
+  </div>

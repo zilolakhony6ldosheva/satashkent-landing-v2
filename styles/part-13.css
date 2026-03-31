@@ -1,0 +1,68 @@
+    @media(max-width:640px) {
+      .hero h1 {
+        font-size: 38px
+      }
+      .hero-sub {
+        font-size: 16px
+      }
+      .section-title {
+        font-size: 32px
+      }
+      .navbar .nav-links {
+        display: none
+      }
+      .navbar .lang-toggle {
+        display: none
+      }
+      .navbar .btn-enroll {
+        display: none
+      }
+      .hamburger {
+        display: flex
+      }
+      .mobile-enroll {
+        display: flex
+      }
+      .scores-grid,
+      .features-grid,
+      .courses-grid,
+      .uni-grid {
+        grid-template-columns: 1fr
+      }
+      .powder-checklist {
+        grid-template-columns: 1fr
+      }
+      .footer-grid {
+        grid-template-columns: 1fr
+      }
+      .globe-stats {
+        flex-direction: column;
+        gap: 24px
+      }
+      .book-card {
+        flex-direction: column;
+        text-align: center
+      }
+      .featured-teacher {
+        flex-direction: column;
+        text-align: center
+      }
+      .community-img {
+        aspect-ratio: 16/9 !important;
+      }
+      .community-img:nth-child(1),
+      .community-img:nth-child(2),
+      .community-img:nth-child(3),
+      .community-img:nth-child(4),
+      .community-img:nth-child(5) {
+        grid-column: 1 / -1 !important;
+      }
+      .community-images {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+      }
+      .referral-inner {
+        flex-direction: column;
+        text-align: center
+      }
+    }

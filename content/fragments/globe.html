@@ -1,0 +1,67 @@
+<section class="globe-section">
+    <div class="globe-overlay" id="globeOverlay" onclick="toggleBio(false)"></div>
+    <div class="globe-layout" style="position:relative; z-index:10;">
+      <div class="globe-viewport" id="globeViewport">
+        <canvas id="globeCanvas"></canvas>
+        <div id="globeLabelsLayer" class="globe-labels-layer"></div>
+        <div id="liveFeed" class="live-feed"></div>
+      </div>
+      <div class="card-panel">
+        <div class="student-card visible" id="studentCard">
+          <div class="card-default" id="cardDefault">
+            <p>← Drag globe. Click any country.</p>
+          </div>
+          <div class="card-content" id="cardContent">
+            <div class="card-country-row">
+              <span class="card-flag" id="cardFlag">🇺🇿</span>
+              <span class="card-country-name" id="cardCountryName">Uzbekistan</span>
+            </div>
+            <div class="card-divider"></div>
+            <div class="avatar-list" id="avatarList"></div>
+            <div class="student-main">
+              <div class="student-name-row">
+                <div class="student-photo-circle" id="studentPhoto">OZ</div>
+                <div>
+                  <div class="student-name" id="studentName">Ozodbek</div>
+                  <div class="score-badge-wrapper" id="studentScoreWrapper">
+                    <div class="score-label">SAT</div>
+                    <div class="score-val" id="studentScore">1500</div>
+                  </div>
+                </div>
+              </div>
+              <div class="uni-card">
+                <div class="uni-label">Accepted</div>
+                <div class="uni-name" id="studentUni">Amherst College</div>
+                <div class="scholarship-pill" id="studentScholarship" style="display:none">Full Ride</div>
+              </div>
+              <div id="studentState1">
+                <div class="student-quote" id="studentQuoteSummary">"I grew up in Sergeli, Tashkent. This fall I begin
+                  at Amherst."</div>
+                <button class="btn-text" id="btnExpand" onclick="toggleBio(true)">Read full story &rarr;</button>
+                <div class="card-nav" style="margin-top:16px;">
+                  <button onclick="prevStudent()">←</button>
+                  <button onclick="nextStudent()">→</button>
+                  <button onclick="window.open('#results', '_self')">See all</button>
+                </div>
+              </div>
+              <div id="studentState2" style="display:none; padding-top:10px;">
+                <div class="student-bio" id="studentBioFull"></div>
+                <button class="btn-text" style="margin-left:0" onclick="toggleBio(false)">&larr; Back</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pill-row-wrapper">
+      <div class="pill-row-label">Or pick a country:</div>
+      <div class="pill-row-scroll">
+        <div class="pill-row" id="countryPillRow"></div>
+      </div>
+    </div>
+    <div class="subtle-scale-text">...and students from 24 more countries</div>
+    <div class="enroll-btn-wrapper">
+      <a href="#enroll-form" class="enroll-btn">Enroll now &rarr;</a>
+      <div class="enroll-micro-copy">Join 270+ alumni now studying at Cornell, Dartmouth, UChicago and more.</div>
+    </div>
+  </section>
